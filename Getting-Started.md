@@ -1,5 +1,5 @@
 # Getting Started
-The first thing you do when making a bot, well you obviously have to [create a bot](https://discord.com/developers/applications). After creating your application you have to press `Bot` on the left and after, press `Add Bot`
+The first thing you do when making a bot, well you obviously have to [create a bot](https://discordapp.com/developers/applications/new). After creating your application you have to press `Bot` on the left and after, press `Add Bot`
 ### Note: You are expected to have at least some javascript and discord.js knowledge if you're creating a discord.js bot.
 ## Cloning the repository
 Open your folder in VSCode (or the editor of your preference) and in a PowerShell terminal run:
