@@ -1,0 +1,1 @@
+## Hi! This is how to set your bot up with a template!
